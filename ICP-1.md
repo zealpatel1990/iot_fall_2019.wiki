@@ -1,7 +1,7 @@
 ### Team Members
 * [Ashish Pant](https://github.com/akkipant/IoT-Fall-2019)
 * [Prerana Samant](https://github.com/preranasam/IoT/wiki/ICP_1_lesson_1)
-* [Shufeng LI](https://github.com/akkipant/IoT-Fall-2019/wiki/ICP_1)
+* [Shufeng LI](https://github.com/sflcoder/IoT)
 
 ### Introduction-Spaceship Interface and Traffic Light
 Arduino is a Micro-Controller used to preform IoT, signaling and many more tasks. We used it to make spaceship-like blinking lights and Traffic Signal. We used Arduino UNO and other basic Electronic components to complete this ICP.
