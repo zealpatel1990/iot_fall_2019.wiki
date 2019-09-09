@@ -24,8 +24,8 @@ Our approach was to take one sensor at a time, interface it to Arduino and displ
 # **Block Diagram:**
 ![Block Diagram-Weather Station](https://i.ibb.co/QbBkNX2/Block-diagram-ICP3.png)
 
-# **Circuit Diagram:**
-
+# **Circuit:**
+![](https://s2.ezgif.com/save/ezgif-2-8593781912c2.jpg)
 
 # **Video :**
 1. [Temperature_Humidity_Sensor](https://www.youtube.com/watch?v=2LkjPAX5Q4w)
@@ -61,7 +61,7 @@ UV Sensor: Index 0 (since readings taken inside the room)
 3. While implementing an integrated code, we changed the input pin to A0 for the UV sensor as it was already used for the light sensor. 
 
 # **Conclusion :**
-
+In ICP-3, we learned about different varieties of sensors used in the weather station. Interfacing one sensor at a time is an easy task, but interfacing all sensors at once and sending all data from the sensors to ThinkSpeak cloud service was exciting and bit difficult too.
 
 # **Github Links :**
 1. [Prerana](https://github.com/preranasam/IoT/wiki/ICP_3_Lesson_3)
