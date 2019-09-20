@@ -35,7 +35,7 @@ App developed: MIT App Inventor
 
 # **Video**
 1. [Bluetooth_Connection](https://www.youtube.com/watch?v=WgC4QLwkMwE&feature=youtu.be)
-2. 
+2. [Android App showing Temperature from arduino](https://youtu.be/QHF4x5XkEF0)
 
 
 # **Evaluation and Discussion:**
