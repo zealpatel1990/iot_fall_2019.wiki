@@ -47,7 +47,7 @@ Our approach was to execute each objective step by step. We first learned to cre
  
 # **Flow Diagram:**
 1. Creating Lower-case node in Node-Red
-![Lowercase](https://i.ibb.co/JFxb1HD/lowercase.png)
+![Lowercase](https://cdn1.imggmi.com/uploads/2019/10/3/f87bb6d38af56b35b7a09e19b0ed4870-full.png)
 2. Creating Celsius to Fahrenheit conversion node in Node-Red
 ![C2F](https://i.ibb.co/NFNB05X/C2F.png)
 3. Connecting Arduino with Node-Red for the blinking of an LED
@@ -56,6 +56,9 @@ Our approach was to execute each objective step by step. We first learned to cre
 ![TLC](https://i.ibb.co/WGP01X3/traffic-light-controller.png)
 
 # **Parameters:**
+1. Initialization of own node.
+2. API of openweathermap and equation to convert Celcius to Fahrenheit.
+3. Pin number of Arduino which are controlled and the delay between repetition in 'timestamp' node.
 
 # **Video:**
 1. [Creating-Lower-case-node](https://youtu.be/_fooCJ8EZIE)
