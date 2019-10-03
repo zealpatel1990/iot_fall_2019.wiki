@@ -65,7 +65,7 @@ Our approach was to execute each objective step by step. We first learned to cre
    [LED_Toggle_Arduino_with_Node-red](https://www.youtube.com/watch?v=mXyMoVgfBkE)
  
    [LED_blinking_Node-Red](https://www.youtube.com/watch?v=cYQDY1XZgtU)
-4. 
+
    
 
 # **Evaluation and Discussion:**
