@@ -19,6 +19,8 @@ Our goal is to implement a smart trash detector to make the garbage management s
 
 # Block Diagram
 ![](https://camo.githubusercontent.com/a184880d6ee533f6297f6e81fdb05b319e3ae299/68747470733a2f2f692e6962622e636f2f4b474830776a462f466561747572652d312e6a7067)
+
+
 ![](https://camo.githubusercontent.com/66a26639930410f633d177cca14bdf7e8abb1eba/68747470733a2f2f692e6962622e636f2f306e68435051722f66656174757265322e706e67)
 # Implementation Plan
 1. We will be developing an Android app which will have access to a phone camera. Camera will click an image of the trash item and it will compare with the model data to distinguish into either organic waste or recyclable category. 
