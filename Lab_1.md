@@ -11,7 +11,7 @@ The objective of the lab was to interface the following sensors with Arduino. Re
 6. Pulse Sensor
 
 Design an Android app using MIT app inventor 2. Read all the sensor data in it and send alert notifications when value is out of the normal operating range.
-
+ 
 # Approaches/Methods
 Our approach was to modify the ICP3 integrated code to add a pulse sensor in it. Add the conditions for normal operating range and display alert messages on LCD. We initially thought of using the Nodemcu with Adafruit IO but it had a lot of connection challenges and we implemented the lab with Arduino Uno.
  
